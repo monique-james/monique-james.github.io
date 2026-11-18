@@ -1,0 +1,145 @@
+body {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222222;
+}
+
+.container {
+    width: 55%;
+}
+
+/* Header */
+header {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid #C5271D;
+    margin-bottom: 3rem;
+}
+
+.kicker {
+    color: #C5271D;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+}
+
+h2 {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 300;
+    margin-bottom: 2rem;
+}
+
+.byline {
+    font-size: 0.85rem;
+    color: #555555;
+    margin-top: 1.5rem;
+    margin-bottom: 0;
+}
+
+/* Main Content */
+section {
+    margin-bottom: 3rem;
+}
+
+h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.85rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+a {
+    color: #C5271D;
+}
+
+.caption {
+    font-size: 0.9rem;
+    color: #555555;
+    margin-top: 0.75rem;
+}
+
+main img {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* Callout Box */
+.box {
+    background-color: #f5f5f5;
+    padding: 2rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.box p:last-child {
+    margin-bottom: 0;
+}
+
+/* Timeline Section */
+.timeline {
+    background-color: #C5271D;
+    color: #ffffff;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    margin-bottom: 0;
+}
+
+.timeline h3 {
+    margin-top: 0;
+    margin-bottom: 2.5rem;
+}
+
+.timeline .row {
+    margin-bottom: 2.5rem;
+}
+
+.timeline .row:last-child {
+    margin-bottom: 0;
+}
+
+.timeline strong {
+    display: block;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.35rem;
+    margin-bottom: 0.5rem;
+}
+
+.timeline img {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.timeline img:last-child {
+    margin-bottom: 0;
+}
+
+/* Footer */
+footer {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    font-size: 0.9rem;
+    color: #555555;
+}
+
+/* Media Query */
+@media (max-width: 767px) {
+    .container {
+        width: 95%;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+}
