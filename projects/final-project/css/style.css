@@ -1,0 +1,349 @@
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #1f2421;
+    background-color: #faf9f6;
+}
+
+h1,
+h2,
+h3,
+.navbar-brand,
+.kicker,
+.byline,
+.stat-box,
+.data-table,
+.source-note,
+.site-footer {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+a {
+    color: #b22222;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 3px;
+}
+
+a:hover {
+    color: #7a1414;
+}
+
+.site-nav {
+    background-color: #14213d;
+    border-bottom: 3px solid #e03a3e;
+}
+
+.site-nav .navbar-brand,
+.site-nav .nav-link {
+    color: #ffffff;
+    font-size: 0.9rem;
+    letter-spacing: 0.03em;
+}
+
+.site-nav .container,
+.hero-topper .container,
+main.container,
+.site-footer .container {
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.site-nav .nav-link:hover {
+    color: #fca311;
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.hero-topper {
+    background-color: #14213d;
+    color: #ffffff;
+    padding: 4.5rem 0 3.5rem;
+    border-bottom: 5px solid #fca311;
+}
+
+.kicker {
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #fca311;
+    margin-bottom: 0.75rem;
+}
+
+.hero-topper h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1.25rem;
+}
+
+.hero-deck {
+    font-size: 1.2rem;
+    color: #e5e5e5;
+    line-height: 1.5;
+    margin-bottom: 1.25rem;
+}
+
+.byline {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.stat-box {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 6px;
+    padding: 1rem 0.75rem;
+    text-align: center;
+    height: 100%;
+}
+
+.stat-number {
+    display: block;
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: #fca311;
+    line-height: 1.1;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.8rem;
+    color: #e2e8f0;
+    margin-top: 0.35rem;
+}
+
+main h2 {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #14213d;
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+main h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #14213d;
+    margin-bottom: 0.35rem;
+}
+
+.chart-subhead {
+    font-size: 0.95rem;
+    color: #4a5568;
+    line-height: 1.45;
+    margin-bottom: 1rem;
+}
+
+viz-card {
+    background-color: #ffffff;
+    border: 1px solid #d9dee5;
+    border-top: 4px solid #14213d;
+    border-radius: 6px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.data-table {
+    font-size: 0.92rem;
+    background-color: #ffffff;
+}
+
+.data-table thead th {
+    background-color: #14213d;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.table-highlight {
+    background-color: #fff8e7;
+    font-weight: 600;
+}
+
+.source-note {
+    font-size: 0.82rem;
+    color: #5a6577;
+    margin-bottom: 0;
+}
+
+custom-bar-chart {
+    margin-top: 1rem;
+}
+
+.bar-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.55rem;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 0.85rem;
+}
+
+.bar-year {
+    width: 85px;
+    font-weight: 600;
+    color: #2d3748;
+    flex-shrink: 0;
+}
+
+.bar-track {
+    flex-grow: 1;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    height: 26px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    background-color: #3b6998;
+    color: #ffffff;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 0.6rem;
+    font-weight: 600;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.bar-spike {
+    background-color: #c81e1e;
+}
+
+.bar-current {
+    background-color: #14213d;
+}
+
+.story-figure {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 0.75rem;
+    border-radius: 6px;
+}
+
+.story-figure figcaption {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 0.88rem;
+    color: #4a5568;
+    line-height: 1.45;
+    margin-top: 0.65rem;
+}
+
+.story-figure figcaption span {
+    display: block;
+    font-size: 0.78rem;
+    color: #718096;
+    margin-top: 0.2rem;
+    font-style: italic;
+}
+
+.story-figure img {
+    max-width: 650px;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.story-pullquote {
+    border-left: 5px solid #e03a3e;
+    background-color: #ffffff;
+    padding: 1.25rem 1.5rem;
+    margin: 2rem 0;
+    border-radius: 0 6px 6px 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.story-pullquote p {
+    font-size: 1.25rem;
+    font-style: italic;
+    font-weight: 600;
+    color: #14213d;
+    margin-bottom: 0;
+    line-height: 1.5;
+}
+
+.action-box {
+    background-color: #ffffff;
+    border: 1px solid #d9dee5;
+    border-left: 5px solid #fca311;
+    border-radius: 6px;
+    padding: 1.75rem;
+}
+
+.action-box h2 {
+    margin-top: 0;
+}
+
+.cost-list {
+    padding-left: 1.25rem;
+    margin-bottom: 0;
+}
+
+.cost-list li {
+    margin-bottom: 0.85rem;
+}
+
+.cost-list li:last-child {
+    margin-bottom: 0;
+}
+
+.site-footer {
+    background-color: #14213d;
+    color: #cbd5e1;
+    padding: 2rem 0;
+    font-size: 0.88rem;
+    margin-top: 4rem;
+}
+
+.site-footer a {
+    color: #fca311;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+    body {
+        font-size: 16px;
+    }
+
+    .hero-topper {
+        padding: 3rem 0 2.5rem;
+    }
+
+    .hero-topper h1 {
+        font-size: 1.75rem;
+    }
+
+    .hero-deck {
+        font-size: 1.05rem;
+    }
+
+    .stat-number {
+        font-size: 1.45rem;
+    }
+
+    .viz-card,
+    .action-box {
+        padding: 1.15rem;
+    }
+
+    .bar-year {
+        width: 72px;
+        font-size: 0.78rem;
+    }
+}
